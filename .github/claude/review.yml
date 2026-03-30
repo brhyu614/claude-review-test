@@ -1,0 +1,5 @@
+review:
+  auto_review: true
+  security: true
+  bugs: true
+  style: true
